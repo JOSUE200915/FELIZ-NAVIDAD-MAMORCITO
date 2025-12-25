@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gracias por todo, mi amor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="index.html">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(180deg, #8b0000, #0f6b4a);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.12);
+            padding: 40px 30px;
+            border-radius: 25px;
+            max-width: 700px;
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.6),
+                        0 0 30px rgba(0, 255, 150, 0.6);
+            backdrop-filter: blur(6px);
+        }
+
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            color: #ffdddd;
+            text-shadow: 0 0 10px #ff4d4d;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.7;
+            margin-bottom: 30px;
+            color: #eafff5;
+        }
+
+        .heart {
+            font-size: 3.5em;
+            animation: latido 1.5s infinite;
+            margin-bottom: 20px;
+        }
+
+        @keyframes latido {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 15px 35px;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #ff4d4d, #1aff9c);
+            color: #0b3d2e;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 0 15px #ffffff;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px #ffffff;
+        }
+
+        .sparkles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            background-image: radial-gradient(white 1px, transparent 1px);
+            background-size: 60px 60px;
+            opacity: 0.2;
+            animation: mover 12s linear infinite;
+        }
+
+        @keyframes mover {
+            from { background-position: 0 0; }
+            to { background-position: 0 120px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="sparkles"></div>
+
+<div class="card">
+    <div class="heart">❤️💚</div>
+<center> <
+                
+    <h1>Gracias por todo mamorcito</h1>
+
+    <p>
+        Quiero darte las gracias por todo, mi amorcito, por estar conmigo en las buenas y en las malas. Deseo que sigamos caminando juntos por la vida, compartiendo cada amanecer y cada anochecer. Quiero estar a tu lado hasta el último momento de mis días.
+Te amo muchísimo mi niña linda. Espero que esta Navidad la disfrutes mucho junto a tu familia. Te mando un abrazo enorme y un besito lleno de cariño. MUAAAAAK
+    </p>
+
+    <p>
+        Te llevo en mi corazón,  
+        hoy y siempre.
+    </p>
+
+    <!-- Si querés regresar -->
+    <a href="index.html" class="btn">Volver</a>
+</div>
+
+</body>
+</html>

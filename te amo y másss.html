@@ -1,0 +1,137 @@
+
+<link rel="stylesheet" href="index.html">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Te Amo y Más</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: radial-gradient(circle at top, #1aff9c 0%, #0b3d2e 35%, #000000 100%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+    overflow:hidden;
+}
+
+/* LUCES NAVIDEÑAS */
+.lights{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    background-image:
+        radial-gradient(#ffffff 2px, transparent 2px),
+        radial-gradient(#1aff9c 2px, transparent 2px),
+        radial-gradient(#b6ffdd 2px, transparent 2px);
+    background-size: 80px 80px, 120px 120px, 160px 160px;
+    animation: luces 10s linear infinite;
+    opacity:0.35;
+}
+
+@keyframes luces{
+    from{ background-position:0 0, 0 0, 0 0; }
+    to{ background-position:0 200px, 0 300px, 0 400px; }
+}
+
+.card{
+    background:rgba(255,255,255,0.12);
+    padding:50px 35px;
+    border-radius:35px;
+    max-width:720px;
+    backdrop-filter:blur(7px);
+    box-shadow:
+        0 0 30px rgba(26,255,156,0.8),
+        0 0 60px rgba(255,255,255,0.4);
+    z-index:2;
+}
+
+h1{
+    font-size:3em;
+    color:#ffffff;
+    text-shadow:
+        0 0 10px #ffffff,
+        0 0 20px #1aff9c,
+        0 0 40px #1aff9c;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:1.2em;
+    line-height:1.8;
+    color:#eafff5;
+    margin-bottom:25px;
+}
+
+.heart{
+    font-size:3.5em;
+    margin-bottom:15px;
+    animation: latir 1.5s infinite;
+}
+
+@keyframes latir{
+    0%{ transform:scale(1); }
+    50%{ transform:scale(1.25); }
+    100%{ transform:scale(1); }
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 40px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    color:#0b3d2e;
+    background:linear-gradient(45deg, #ffffff, #1aff9c);
+    box-shadow:0 0 20px #ffffff;
+    transition:transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 35px #ffffff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="lights"></div>
+
+<div class="card">
+    <div class="heart">🤍💚</div>
+
+    <h1>Te Amo y Más</h1>
+
+    <p>
+       <p>Te amo y más mi amor te amo y más. Nada ni nadie podrá impedir nuestro amor ni lo que siento por ti. Eres todo lo que siempre necesité y todo lo que siempre anhelé. Gracias por estar conmigo en cada momento, por no soltarme nunca.</p>
+<p>De verdad te digo que te amo más que nada en este mundo. Espero que sigamos juntos toda la vida y que sigamos cuidando y criando a nuestro niño chiquitito, que ahora está dormidito y peludito.</p>
+<p>Te amo y más mi amor.
+Besos.</p>
+
+    </p>
+
+    <p>
+        No es solo amor,  
+        es todo lo que siento por ti.
+    </p>
+
+    <a href="index.html" class="btn">Volver</a>
+</div>
+
+</body>
+</html>
